@@ -1,2 +1,2 @@
-Ini adalah baris pertama
+Ini baris pertama saya.
 Ini baris kedua saya.
